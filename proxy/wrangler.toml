@@ -1,0 +1,7 @@
+name = "grok-assistant-proxy"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+# [vars]
+# ALLOWED_ORIGIN = "https://YOUR-USERNAME.github.io"
+# Optional key-hiding mode (set secrets with: npx wrangler secret put XAI_API_KEY / PROXY_PASSWORD)
